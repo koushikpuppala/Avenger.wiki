@@ -4,4 +4,4 @@
 <img alt="Uptime Robot ratio (7 days)" src="https://img.shields.io/uptimerobot/ratio/7/m787686560-b6b5d21868174886a3c037b6?style=social">
 </div>
 
-<p>Check Full Commands Here :-<a href='./Commands.md'>Commands</a></p>
+<p>Check Full Commands Here :-<a href='https://github.com/puppala-koushik/Avenger/wiki/Commands'>Commands</a></p>
